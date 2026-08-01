@@ -1,0 +1,1 @@
+﻿UPDATE users SET mot_de_passe = '$2a$10$6RDbu6kCGdHvzWbBDFVCmeEHnRprxizNO3CQi8Hxgm9h6tGNWyLPG';
